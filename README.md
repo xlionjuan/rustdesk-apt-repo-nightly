@@ -24,7 +24,8 @@ This repo provides the following three architectures
 
 * `amd64`  (x86_64)
 * `arm64`  (aarch64)
-* `armhf`  (armv7, desktop only, sciter version)
+* `riscv64`
+* `armhf`  (armv7, sciter version only)
 
 ## Update frequency
 
