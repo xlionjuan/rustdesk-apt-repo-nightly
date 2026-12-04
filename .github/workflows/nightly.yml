@@ -89,7 +89,7 @@ jobs:
             RUSTDESK_URL_RISCV64=$(cat dl_urls.txt | grep '\.deb' | grep riscv64 | grep -v sciter)
             RUSTDESK_URL_ARMHF=$(cat dl_urls.txt | grep '\.deb' | grep armv7)
 
-            wget2 "$RUSTDESK_URL_AMD64" "$RUSTDESK_URL_ARM64" "$RUSTDESK_URL_ARMHF" "RUSTDESK_URL_RISCV64"
+            wget2 "$RUSTDESK_URL_AMD64" "$RUSTDESK_URL_ARM64" "$RUSTDESK_URL_ARMHF" "$RUSTDESK_URL_RISCV64"
 
             xlion-repo-utils-gh --verify --workfolder $WORKFOLDER
 
