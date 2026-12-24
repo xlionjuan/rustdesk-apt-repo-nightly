@@ -26,7 +26,7 @@ jobs:
         - name: Create index.html
           run: |
             set -euo pipefail
-            mkdir refresh-wwwroot
+            mkdir -p refresh-wwwroot
 
             tee refresh-wwwroot/index.html << EOF
             <!DOCTYPE html>

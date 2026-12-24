@@ -20,7 +20,7 @@ The download and verification logic is handled by [xlion-repo-utils-gh](https://
 
 ## Architectures
 
-This repo provides the following three architectures
+This repo provides the following four architectures
 
 * `amd64`  (x86_64)
 * `arm64`  (aarch64)
